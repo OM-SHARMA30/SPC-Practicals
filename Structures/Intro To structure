@@ -1,1 +1,20 @@
+#include <stdio.h>
+#include <string.h>
 
+struct studentinfo {
+    char name[50];
+    int rollno;
+    float marks;
+};
+
+int main() {
+    struct studentinfo s1;
+    s1.marks = 97.67;
+    s1.rollno = 4567;
+    strcpy(s1.name, "Amit");
+
+    printf("%s\n", s1.name);
+    printf("%d\n", s1.rollno);
+    printf("%.2f\n", s1.marks);
+    return 0;
+}
